@@ -1,0 +1,2 @@
+# SNEAKE-FOR-KAY-DEVICES
+נחש לקין S1
